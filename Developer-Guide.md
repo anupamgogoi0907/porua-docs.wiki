@@ -1,0 +1,23 @@
+## Maven Setting
+Please add the following repository to your Maven settings.xml
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd">
+	<activeProfiles>
+		<activeProfile>porua</activeProfile>
+	</activeProfiles>
+	<profiles>
+		<profile>
+			<id>porua</id>
+			<repositories>
+				<repository>
+					<id>porua-repo</id>
+					<url>https://rawgit.com/anupamgogoi0907/artifacts/porua/</url>
+				</repository>
+			</repositories>
+		</profile>
+	</profiles>
+</settings>
+```
