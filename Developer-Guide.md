@@ -21,3 +21,8 @@ Please add the following repository to your Maven settings.xml
 	</profiles>
 </settings>
 ```
+## Create Porua Application
+Use the following archetype to create a Porua Application.
+```
+mvn -B archetype:generate -DarchetypeGroupId=com.porua -DarchetypeArtifactId=archetype-porua-archetype  -DgroupId=com.dev.app -DartifactId=my-app
+```
