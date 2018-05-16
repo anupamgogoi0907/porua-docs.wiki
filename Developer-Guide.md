@@ -26,3 +26,8 @@ Use the following archetype to create a Porua Application.
 ```
 mvn -B archetype:generate -DarchetypeGroupId=com.porua -DarchetypeArtifactId=archetype-porua-archetype  -DgroupId=com.dev.app -DartifactId=my-app
 ```
+## Import Porua Application To Eclipse
+Once the project is created now import it to eclipse. The Maven libraries might not be in the classpath. So, execute the following Maven command.
+```
+mvn eclipse:eclipse
+```
