@@ -10,5 +10,5 @@
 * [About](https://github.com/anupamgogoi0907/porua-docs/wiki/Eclipse-Plugin)
 
 ### Porua Application
-* [Configuration](https://github.com/anupamgogoi0907/porua-docs/wiki/Developer-Guide)
+* [Configuration](https://github.com/anupamgogoi0907/porua-docs/wiki/Configuration)
 ### Connector Development
