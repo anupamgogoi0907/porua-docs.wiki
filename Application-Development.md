@@ -3,3 +3,6 @@ Developing Porua Application is as easy as developing any other Drag & Drop appl
 
 ### Important Note
 The initial version contains very few components. But, the beauty of the platform is that the platform comes with custom component development toolkit and thereby components can be developed and added to the runtime. For more information please read the Connector Development section
+
+# Application Development Guide
+Before starting application development please install Maven and [configure](https://github.com/anupamgogoi0907/porua-docs/wiki/Configuration)
