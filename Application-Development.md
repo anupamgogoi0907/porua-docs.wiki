@@ -6,3 +6,21 @@ The initial version contains very few components. But, the beauty of the platfor
 
 # Application Development Guide
 Before starting application development please install Maven and [configure](https://github.com/anupamgogoi0907/porua-docs/wiki/Configuration). Also please read about the [Eclipse plugin](https://github.com/anupamgogoi0907/porua-docs/wiki/Eclipse-Plugin)
+
+## Create Porua Application
+Use the following archetype to create a Porua Application,
+```
+mvn -B archetype:generate -DarchetypeGroupId=com.porua -DarchetypeArtifactId=archetype-porua-archetype  -DgroupId=com.dev.app -DartifactId=my-app
+```
+Once the project is created browse to the root folder of the project and execute the following Maven commands,
+
+```
+mvn compile
+mvn eclipse:eclipse
+```
+
+## Import the project 
+Import the project to Eclipse. The project structure is as shown below,
+![Project Structure](https://github.com/anupamgogoi0907/porua-docs/blob/master/images/project-structure.png?raw=true)
+
+It's a simple Maven project. 
