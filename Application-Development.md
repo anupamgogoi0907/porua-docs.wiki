@@ -43,3 +43,13 @@ public class AppRunner {
 
 ```
 
+Build the project first using Maven
+
+```
+mvn clean install
+
+```
+After this step, execute the Java class method. The app will be up and running.
+
+# To Do
+Debugging functionality is not yet implemented in the current version of the plugin. In the next version it will be implemented.
