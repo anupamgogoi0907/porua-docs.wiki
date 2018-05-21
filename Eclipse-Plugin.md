@@ -12,6 +12,9 @@ Once the installation is done the following wizards and views will be available.
 
 ## New -> Porua -> Configuration File
 ![Configuration File](https://github.com/anupamgogoi0907/porua-docs/blob/master/images/new-wizard.png?raw=true)
+The configuration file is the application. This wizard creates a xml file where the components/connectors can be configured. It's a simple xml file. 
+![](https://github.com/anupamgogoi0907/porua-docs/blob/master/images/eclipse-plugin-1.0.0.png?raw=true)
+
 
 ## Show View -> Porua Views
 ![Views](https://github.com/anupamgogoi0907/porua-docs/blob/master/images/plugin-views.png?raw=true)
