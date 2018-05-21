@@ -27,3 +27,19 @@ It's a simple Maven project. New configuration files can be added by right-click
 
 ## Running the Project
 Running the project is still manual. A simple piece of Java code should be written to run the project. (In the coming version this feature will be implemented in the Plugin itself)
+
+```
+package runner;
+
+import com.porua.container.PoruaContainer;
+
+public class AppRunner {
+
+	public static void main(String[] a) throws Exception {
+		 PoruaContainer.scanSingleApp();
+	}
+
+}
+
+```
+
