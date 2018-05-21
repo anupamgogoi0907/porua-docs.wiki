@@ -13,4 +13,5 @@ Once the installation is done the following wizards and views will be available.
 ## New -> Porua -> Configuration File
 ![Configuration File](https://github.com/anupamgogoi0907/porua-docs/blob/master/images/new-wizard.png?raw=true)
 
-
+## Show View -> Porua Views
+![Views](https://github.com/anupamgogoi0907/porua-docs/blob/master/images/plugin-views.png?raw=true)
