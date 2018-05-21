@@ -29,5 +29,6 @@ mvn -B archetype:generate -DarchetypeGroupId=com.porua -DarchetypeArtifactId=arc
 ## Import Porua Application To Eclipse
 Once the project is created now import it to eclipse. The Maven libraries might not be in the classpath. So, execute the following Maven command.
 ```
+mvn compile
 mvn eclipse:eclipse
 ```
