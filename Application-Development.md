@@ -23,5 +23,5 @@ mvn eclipse:eclipse
 Import the project to Eclipse. The project structure is as shown below,
 ![Project Structure](https://github.com/anupamgogoi0907/porua-docs/blob/master/images/project-structure.png?raw=true)
 
-It's a simple Maven project. New configuration files can be added by right clicking on the root of the project and New -> Porua Wizards -> Configuration File.
+It's a simple Maven project. New configuration files can be added by right-clicking on the root of the project and New -> Porua Wizards -> Configuration File. Components can be added by dragging from the Palettes view and dropping to the configuration file. 
 
