@@ -6,11 +6,11 @@ Please download the Eclipse plugin from this [link](https://rawgit.com/anupamgog
 
 # Installation 
 With the initial release, the plugin installation is manual. Please paste the downloaded plugin jar inside the **dropins** directory of your eclipse installation. Please check this screenshot,
-![](https://github.com/anupamgogoi0907/porua-docs/blob/master/eclipse-plugin-installation.png?raw=true)
+![](https://github.com/anupamgogoi0907/porua-docs/blob/master/images/eclipse-plugin-installation.png?raw=true)
 # Wizards
 Once the installation is done the following wizards and views will be available.
 
 ## New -> Porua -> Configuration File
-![Configuration File](https://github.com/anupamgogoi0907/porua-docs/blob/master/new-wizard.png?raw=true)
+![Configuration File](https://github.com/anupamgogoi0907/porua-docs/blob/master/images/new-wizard.png?raw=true)
 
 
