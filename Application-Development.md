@@ -25,3 +25,5 @@ Import the project to Eclipse. The project structure is as shown below,
 
 It's a simple Maven project. New configuration files can be added by right-clicking on the root of the project and New -> Porua Wizards -> Configuration File. Components can be added by dragging from the Palettes view and dropping to the configuration file. 
 
+## Running the Project
+Running the project is still manual. A simple piece of Java code should be written to run the project. (In the coming version this feature will be implemented in the Plugin itself)
