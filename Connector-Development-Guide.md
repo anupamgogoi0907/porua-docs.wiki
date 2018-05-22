@@ -25,7 +25,39 @@ It creates a simple Maven project.
 # Connector Code
 The connector is a simple Java class that extends from [MessageProcessor](https://raw.githubusercontent.com/anupamgogoi0907/porua-esb/master/porua/porua-core/src/main/java/com/porua/core/processor/MessageProcessor.java)
 
-To make the class a Connector it must be annonated with [@Connector](https://github.com/anupamgogoi0907/porua-esb/blob/master/porua/porua-core/src/main/java/com/porua/core/tag/Connector.java) annotation
+To make the class a Connector it must be annotated with [@Connector](https://github.com/anupamgogoi0907/porua-esb/blob/master/porua/porua-core/src/main/java/com/porua/core/tag/Connector.java) annotation
 The required arguments for the annotation are,
 
+| Parameter  | Description |
+| ------------- | ------------- |
+| tagName  | The xml tag of the connector that will be reflected in the application configuration file.  |
+| tagNamespace  | The namespace to which the connector belogs.  |
+| tagSchemaLocation | Schemalocation of the tag. |
+| imageName | The image that for the connector. It will be reflected in the Eclipse plugin palette. |
+
+Here is a simle example,
+```
+package com.custom.connector;
+
+import com.porua.core.processor.MessageProcessor;
+import com.porua.core.tag.Connector;
+import com.porua.core.tag.ConnectorConfig;
+
+@Connector(tagName = "con-one", tagNamespace = "http://www.connector.com/custom", tagSchemaLocation = "http://www.connector.com/custom/custom.xsd", imageName = "")
+public class ConnectorOne extends MessageProcessor {
+	private String name;
+
+	@ConnectorConfig(configName = "config-ref", tagName = "con-one-fonfig")
+	private ConnectorOneConfig config;
+
+	public String getName() {
+		return name;
+	}
+
+	public void setName(String name) {
+		this.name = name;
+	}
+
+}
+```
 
