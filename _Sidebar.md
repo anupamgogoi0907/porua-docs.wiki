@@ -1,14 +1,10 @@
 ### Porua
 * [About](https://github.com/anupamgogoi0907/porua-docs/wiki)
-
 ### Runtime
 * [Core Runtime](https://github.com/anupamgogoi0907/porua-docs/wiki/Runtime)
-
 ### Connectors
-
 ### Eclipse Plugin
 * [About](https://github.com/anupamgogoi0907/porua-docs/wiki/Eclipse-Plugin)
-
 ### Porua Application
 * [Configuration](https://github.com/anupamgogoi0907/porua-docs/wiki/Configuration)
 * [Application Development](https://github.com/anupamgogoi0907/porua-docs/wiki/Application-Development)
