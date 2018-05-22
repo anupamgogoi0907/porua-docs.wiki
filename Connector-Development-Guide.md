@@ -31,11 +31,11 @@ The required arguments for the annotation are,
 | Parameter  | Description |
 | ------------- | ------------- |
 | tagName  | The xml tag of the connector that will be reflected in the application configuration file.  |
-| tagNamespace  | The namespace to which the connector belogs.  |
+| tagNamespace  | The namespace to which the connector belongs.  |
 | tagSchemaLocation | Schemalocation of the tag. |
-| imageName | The image that for the connector. It will be reflected in the Eclipse plugin palette. |
+| imageName | The image that for the connector. It will be reflected in the Eclipse plugin palette. The image must be stored in **src/main/resource** directory |
 
-Here is a simle example,
+Here is a simple example,
 ```
 package com.custom.connector;
 
