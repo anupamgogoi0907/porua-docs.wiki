@@ -60,4 +60,42 @@ public class ConnectorOne extends MessageProcessor {
 
 }
 ```
+# Connector Configuration
+The configuration parameter of the connector can be put in a separate class (although it can be put inside the connector class). Once the configuration is declared in a separate class, it must be linked to the connector. It can be done via [@ConnectorConfig](https://github.com/anupamgogoi0907/porua-esb/blob/master/porua/porua-core/src/main/java/com/porua/core/tag/ConnectorConfig.java) annotation.
 
+Note: When a connector configuration is declared in a separate class the **name** property is required. Here is a simple example,
+```
+package com.custom.connector;
+
+public class ConnectorOneConfig {
+
+	private String name;
+	private String host;
+	private int port;
+
+	public String getHost() {
+		return host;
+	}
+
+	public void setHost(String host) {
+		this.host = host;
+	}
+
+	public int getPort() {
+		return port;
+	}
+
+	public void setPort(int port) {
+		this.port = port;
+	}
+
+	public String getName() {
+		return name;
+	}
+
+	public void setName(String name) {
+		this.name = name;
+	}
+
+}
+```
