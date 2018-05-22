@@ -23,3 +23,13 @@ The main configuration parameters of the plugin are,
 | ------------- | ------------- |
 | pkg  | Define the name of the target package to where generated classes will go.  |
 | connectors  | The connector class. (_Not the connector configuration class_)  |
+
+# Maven Goals
+Currently, there are four maven goals in the plugin.
+
+| Plugin Goal  | Description |
+| ------------- | ------------- |
+| genjava  | This will generate all necessary java classes (Spring bean definition,handlers, Palette classes), spring handlers etc.  |
+| genpalette  | This will generate only the Palette related classes.  |
+| genxsd  | This will generate the xsd of the connector.  |
+| genjar  | This will generate the palette jar. The jar can be directly dropped inside the **plugin** folder of the Porua standalone ESB. Then when you restart the Eclipse the connector will be availabe as a drag & drop palette component  |
