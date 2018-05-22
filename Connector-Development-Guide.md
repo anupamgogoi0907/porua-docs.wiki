@@ -22,7 +22,7 @@ mvn -B archetype:generate \
 ```
 It creates a simple Maven project.
 
-# Connector Code
+# Connector
 The connector is a simple Java class that extends from [MessageProcessor](https://raw.githubusercontent.com/anupamgogoi0907/porua-esb/master/porua/porua-core/src/main/java/com/porua/core/processor/MessageProcessor.java)
 
 To make the class a Connector it must be annotated with [@Connector](https://github.com/anupamgogoi0907/porua-esb/blob/master/porua/porua-core/src/main/java/com/porua/core/tag/Connector.java) annotation
@@ -116,3 +116,13 @@ The [@ConnectorConfig](https://github.com/anupamgogoi0907/porua-esb/blob/master/
 | tagName  | Name of the xml tag.  |
 
 _Note: As the connector configuration belongs to the same namespace as the connector declaring namespace and schema location is not required._
+
+# Connector Logic
+The connector logic goes inside the ``` void process() ``` method.
+```
+@Override
+public void process() {
+ // Your custom logic
+ super.process();
+}
+```
