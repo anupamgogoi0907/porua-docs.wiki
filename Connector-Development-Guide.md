@@ -43,7 +43,7 @@ import com.porua.core.processor.MessageProcessor;
 import com.porua.core.tag.Connector;
 import com.porua.core.tag.ConnectorConfig;
 
-@Connector(tagName = "con-one", tagNamespace = "http://www.connector.com/custom", tagSchemaLocation = "http://www.connector.com/custom/custom.xsd", imageName = "")
+@Connector(tagName = "con-one", tagNamespace = "http://www.connector.com/custom", tagSchemaLocation = "http://www.connector.com/custom/custom.xsd", imageName = "hello.png")
 public class ConnectorOne extends MessageProcessor {
 	private String name;
 
@@ -53,7 +53,7 @@ public class ConnectorOne extends MessageProcessor {
 	
 	@Override
 	public void process() {
-		// Your custom logic
+		poruaContext.setPayload("Hello");
 		super.process();
 	}
 	
@@ -63,6 +63,14 @@ public class ConnectorOne extends MessageProcessor {
 
 	public void setName(String name) {
 		this.name = name;
+	}
+
+	public ConnectorOneConfig getConfig() {
+		return config;
+	}
+
+	public void setConfig(ConnectorOneConfig config) {
+		this.config = config;
 	}
 
 }
@@ -126,7 +134,7 @@ The connector logic goes inside the ``` void process() ``` method.
 ```
 @Override
 public void process() {
- // Your custom logic
- super.process();
+    poruaContext.setPayload("Hello");
+    super.process();
 }
 ```
