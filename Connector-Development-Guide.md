@@ -50,6 +50,13 @@ public class ConnectorOne extends MessageProcessor {
 	@ConnectorConfig(configName = "config-ref", tagName = "con-one-fonfig")
 	private ConnectorOneConfig config;
 
+	
+	@Override
+	public void process() {
+		// Your custom logic
+		super.process();
+	}
+	
 	public String getName() {
 		return name;
 	}
@@ -59,6 +66,7 @@ public class ConnectorOne extends MessageProcessor {
 	}
 
 }
+
 ```
 # Connector Configuration
 The configuration parameter of the connector can be put in a separate class (although it can be put inside the connector class). Once the configuration is declared in a separate class, it must be linked to the connector. It can be done via [@ConnectorConfig](https://github.com/anupamgogoi0907/porua-esb/blob/master/porua/porua-core/src/main/java/com/porua/core/tag/ConnectorConfig.java) annotation.
