@@ -57,4 +57,4 @@ Execute the genjar goal of the plugin,
    ``` 
      mvn compile com.porua:codegen-maven-plugin:1.0.0:genjar
    ```
-This will create a directory called **palette** in the root of the connector project and generate a jar inside it. Copy this jar and put it inside the plugin directory of the stabdalone Porua ESB. Restart Eclipse and the connector palette will be available.
+This will create a directory called **palette** in the root of the connector project and generate a jar inside it. Copy this jar and put it inside the **plugin** directory of the stabdalone Porua ESB. Restart Eclipse and the connector palette will be available.
