@@ -10,3 +10,4 @@
 * [Application Development](https://github.com/anupamgogoi0907/porua-docs/wiki/Application-Development)
 ### Connector Development
 * [Quick Start](https://github.com/anupamgogoi0907/porua-docs/wiki/Connector-Development-Guide)
+* [Generate Connector Assets](https://github.com/anupamgogoi0907/porua-docs/wiki/Generate-Connector-Assets)
