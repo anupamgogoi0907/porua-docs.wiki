@@ -1,1 +1,2 @@
-Connectors
+# Introduction
+Currently, there are a very few connectors bundled with the ESB. The connector development is still in progress. The main aim of this project is to create a platform to run the connectors/components.
