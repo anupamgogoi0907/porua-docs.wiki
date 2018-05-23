@@ -12,7 +12,11 @@ The runtime structure is simple as explained below. ![](https://github.com/anupa
 | ------------- | ------------- |
 | app  | All the deployable jars go to this directory.  |
 | lib  | Runtime specific jars.   |
-| plugin  | When a custom connector is developed the palette jar must be put under this directry.Eclipse will look for this directory to load the palette components to visually display.  |
+| plugin  | When a custom connector is developed the palette jar must be put under this directory. Eclipse will look for this directory to load the palette components to visually display.  |
 
 
-
+# Running the Standalone Runtime
+Execute the following command to run,
+```
+java -jar porua-container-1.0.0.jar
+```
