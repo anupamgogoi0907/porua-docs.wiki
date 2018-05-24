@@ -11,11 +11,12 @@ With the initial release, the plugin installation is manual. Please paste the do
 Once the installation is done the following wizards and views will be available.
 
 ## Preferences -> Porua
+The Maven Home and Porua Home (Standalone ESB) bust be configured in the plugin.
 ![Porua Preference](https://github.com/anupamgogoi0907/porua-docs/blob/master/images/preferences.png?raw=true)
 
 ## New -> Porua Wizards -> Configuration File
 ![Configuration File](https://github.com/anupamgogoi0907/porua-docs/blob/master/images/new-wizard.png?raw=true)
-The configuration file is the application. This wizard creates a xml file where the components/connectors can be configured. It's a simple xml file. 
+The configuration file is the application. This wizard creates an XML file where the components/connectors can be configured. It's a simple XML file. 
 
 ![](https://github.com/anupamgogoi0907/porua-docs/blob/master/images/eclipse-plugin-1.0.0.png?raw=true)
 
