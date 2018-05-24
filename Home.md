@@ -6,6 +6,6 @@ A worker ant has impressive characteristics. It can withstand 1000 times its own
 
 # Framework Components
 The framework comes with the following main components,
-* **Porua Runtime**
-* **Eclipse Plugin**
-* **Connector Development tool**
+* [**Porua Runtime**](https://github.com/anupamgogoi0907/porua-docs/wiki/Runtime)
+* [**Eclipse Plugin**](https://github.com/anupamgogoi0907/porua-docs/wiki/Eclipse-Plugin)
+* [**Connector Development tool**](https://github.com/anupamgogoi0907/porua-docs/wiki/Connector-Development-Guide)
