@@ -25,7 +25,7 @@ It creates a simple Maven project.
 # Connector
 The connector is a simple Java class that extends from [MessageProcessor](https://raw.githubusercontent.com/anupamgogoi0907/porua-esb/master/porua/porua-core/src/main/java/com/porua/core/processor/MessageProcessor.java)
 
-To make the class a Connector it must be annotated with [@Connector](https://github.com/anupamgogoi0907/porua-esb/blob/master/porua/porua-core/src/main/java/com/porua/core/tag/Connector.java) annotation
+To make the class a Connector it must be annotated with [@Connector](https://github.com/anupamgogoi0907/porua-esb/blob/master/porua/porua-core/src/main/java/com/porua/core/tag/Connector.java) annotation.
 The required arguments for the annotation are,
 
 | Parameter  | Description |
