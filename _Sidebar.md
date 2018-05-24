@@ -12,3 +12,4 @@
 ### Connector Development
 * [Quick Start](https://github.com/anupamgogoi0907/porua-docs/wiki/Connector-Development-Guide)
 * [Generate Connector Assets](https://github.com/anupamgogoi0907/porua-docs/wiki/Generate-Connector-Assets)
+* [Using The Custom Connector](https://github.com/anupamgogoi0907/porua-docs/wiki/Using-The-Custom-Connector)
