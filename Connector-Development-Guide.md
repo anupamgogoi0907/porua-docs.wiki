@@ -79,7 +79,7 @@ public class ConnectorOne extends MessageProcessor {
 Note: **Getter/Setter of all declared properties are mandatory.**
 
 # Connector Configuration
-The configuration parameters of the connector can be put in a separate class (although it can be put inside the connector class). Once the configuration is declared in a separate class, it must be linked to the connector. It can be done via** @ConnectorConfig** annotation.
+The configuration parameters of the connector can be put in a separate class (although it can be put inside the connector class). Once the configuration is declared in a separate class, it must be linked to the connector. It can be done via **@ConnectorConfig** annotation.
 
 _Note: When a connector configuration is declared in a separate class the **name** property is required._ 
 Here is a simple example,
@@ -120,7 +120,7 @@ public class ConnectorOneConfig {
 ```
 Note: **Getter/Setter of all declared properties are mandatory.**
 
-The [@ConnectorConfig](https://github.com/anupamgogoi0907/porua-esb/blob/master/porua/porua-core/src/main/java/com/porua/core/tag/ConnectorConfig.java) annotation has the following required parameters,
+The **@ConnectorConfig** annotation has the following required parameters,
 
 | Parameter  | Description |
 | ------------- | ------------- |
