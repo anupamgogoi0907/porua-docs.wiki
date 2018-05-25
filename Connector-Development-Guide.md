@@ -23,16 +23,16 @@ mvn -B archetype:generate \
 It creates a simple Maven project.
 
 # Connector
-The connector is a simple Java class that extends from [MessageProcessor](https://raw.githubusercontent.com/anupamgogoi0907/porua-esb/master/porua/porua-core/src/main/java/com/porua/core/processor/MessageProcessor.java)
+The connector is a simple Java class that extends from **MessageProcessor** abstract class.
 
-To make the class a Connector it must be annotated with [@Connector](https://github.com/anupamgogoi0907/porua-esb/blob/master/porua/porua-core/src/main/java/com/porua/core/tag/Connector.java) annotation.
+To make the class a Connector it must be annotated with **@Connector** annotation.
 The required arguments for the annotation are,
 
 | Parameter  | Description |
 | ------------- | ------------- |
 | tagName  | The xml tag of the connector that will be reflected in the application configuration file.  |
 | tagNamespace  | The namespace to which the connector belongs.  |
-| tagSchemaLocation | Schemalocation of the tag. |
+| tagSchemaLocatioSchema locationtion of the tag. |
 | imageName | The image that for the connector. It will be reflected in the Eclipse plugin palette. The image must be stored in **src/main/resource** directory |
 
 Here is a simple example,
@@ -79,7 +79,7 @@ public class ConnectorOne extends MessageProcessor {
 Note: **Getter/Setter of all declared properties are mandatory.**
 
 # Connector Configuration
-The configuration parameters of the connector can be put in a separate class (although it can be put inside the connector class). Once the configuration is declared in a separate class, it must be linked to the connector. It can be done via [@ConnectorConfig](https://github.com/anupamgogoi0907/porua-esb/blob/master/porua/porua-core/src/main/java/com/porua/core/tag/ConnectorConfig.java) annotation.
+The configuration parameters of the connector can be put in a separate class (although it can be put inside the connector class). Once the configuration is declared in a separate class, it must be linked to the connector. It can be done via** @ConnectorConfig** annotation.
 
 _Note: When a connector configuration is declared in a separate class the **name** property is required._ 
 Here is a simple example,
