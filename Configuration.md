@@ -17,6 +17,12 @@ Please add the following repository to your Maven settings.xml
 					<url>https://rawgit.com/anupamgogoi0907/porua-docs/porua-artifacts/</url>
 				</repository>
 			</repositories>
+                        <pluginRepositories>
+				<pluginRepository>
+					<id>porua-plugin</id>
+					<url>https://rawgit.com/anupamgogoi0907/porua-docs/porua-artifacts/</url>
+				</pluginRepository>
+			</pluginRepositories>
 		</profile>
 	</profiles>
 </settings>
