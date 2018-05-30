@@ -12,5 +12,5 @@ The framework comes with the following main components,
 
 # Demo 
 Please check the Youtube videos:
-* [Porua Application](https://www.youtube.com/watch?v=nvXB7bsQdEI)
-* [Custom Connector](https://youtu.be/TlEfpm4ptzE)
+* [Porua Application Develppment](https://www.youtube.com/watch?v=nvXB7bsQdEI)
+* [Custom Connector Development](https://youtu.be/TlEfpm4ptzE)
