@@ -1,1 +1,0 @@
-![](https://github.com/anupamgogoi0907/porua-docs/blob/master/images/porua-logo.png?raw=true)
