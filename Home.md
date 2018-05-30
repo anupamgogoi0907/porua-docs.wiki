@@ -11,4 +11,6 @@ The framework comes with the following main components,
 * [**Connector Development tool**](https://github.com/anupamgogoi0907/porua-docs/wiki/Connector-Development-Guide)
 
 # Demo 
-Please check this Youtube [video](https://www.youtube.com/watch?v=nvXB7bsQdEI) for an overview.
+Please check the Youtube videos:
+* [Porua Application](https://www.youtube.com/watch?v=nvXB7bsQdEI)
+* [Custom Connector](https://youtu.be/TlEfpm4ptzE)
