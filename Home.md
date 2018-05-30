@@ -2,7 +2,7 @@
   <img src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/porua-logo.png?raw=true"/>
 </p>
 
-The project started to understand the working of an ESB (Enterprise Service Bus) and thereby creating a prototype with all possible tools and plugins including a plugin for Eclipse for easy and faster development of integration projects.
+The project was kick-started to understand the working of an ESB (Enterprise Service Bus) and its functionalities by creating a simple prototype. The project mainly focuses on a Platform that can run various connectors seamlessly. Connectors are components that connect to various systems e.g Salesforce, SAP, Database to name a few and with the connectors, an integration application (Porua Application) is developed and deployed in the Porua Runtime for seamless connection with diverse systems.
 
 A worker ant has impressive characteristics. It can withstand 1000 times its own weight. As the main purpose of an ESB is to carry a payload and modifying the payload while on the go, the name of the project has been kept as **Porua**, which means ant in my native language.  
 
