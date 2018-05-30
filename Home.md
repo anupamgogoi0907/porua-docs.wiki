@@ -1,4 +1,6 @@
-![Ant](https://github.com/anupamgogoi0907/porua-docs/blob/master/images/porua-logo.png?raw=true)
+<p align="center">
+  <img src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/porua-logo.png?raw=true"/>
+</p>
 
 The project started to understand the working of an ESB (Enterprise Service Bus) and thereby creating a prototype with all possible tools and plugins including a plugin for Eclipse for easy and faster development of integration projects.
 
