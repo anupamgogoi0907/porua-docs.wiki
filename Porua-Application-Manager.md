@@ -15,5 +15,9 @@ Once the ESB is up and running start the PAM module,
 sh run-pam.sh
 ```
 # Using PAM
-Navige to http://localhost:8080/ and you will be presented with a very simple gui.
-
+Navigate to http://localhost:8080/ and you will be presented with a very simple gui.
+Use the following credentials,
+```
+login: admin
+password: admin
+```
