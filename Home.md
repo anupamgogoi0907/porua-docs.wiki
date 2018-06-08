@@ -13,6 +13,7 @@ The framework comes with the following main components,
 * [**Porua Runtime**](https://github.com/anupamgogoi0907/porua-docs/wiki/Runtime)
 * [**Eclipse Plugin**](https://github.com/anupamgogoi0907/porua-docs/wiki/Eclipse-Plugin)
 * [**Connector Development tool**](https://github.com/anupamgogoi0907/porua-docs/wiki/Connector-Development-Guide)
+* [**Porua Application Manager**](https://github.com/anupamgogoi0907/porua-docs/wiki/Porua-Application-Manager#introduction)
 
 # Demo 
 Please check the Youtube videos:
