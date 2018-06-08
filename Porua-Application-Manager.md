@@ -2,7 +2,7 @@
 Porua Application Manager (PAM) is a web module to facilitate management of Porua Applications. The module comes bundled with the Porua Standalone ESB.
 
 # Run the PAM
-PAM requires the Standalone ESB up and running. (Because internally it connects to the Standalone ESB via JMX)
+PAM requires the [Standalone ESB](https://github.com/anupamgogoi0907/porua-docs/wiki/Runtime#porua-runtime) up and running. (Because internally it connects to the Standalone ESB via JMX)
 
 ## Starting the Standalone PAM 
 
