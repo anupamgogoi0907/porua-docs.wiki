@@ -17,7 +17,8 @@ The runtime structure is simple as explained below. ![](https://github.com/anupa
 
 
 # Running the Standalone Runtime
+Make sure that the port 8855 is free in the machine.
 Execute the following command to run,
 ```
-java -jar porua-container-1.0.0.jar
+sh run-esb.sh
 ```
