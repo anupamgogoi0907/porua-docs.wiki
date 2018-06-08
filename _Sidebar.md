@@ -9,6 +9,8 @@
 ### Porua Application
 * [Configuration](https://github.com/anupamgogoi0907/porua-docs/wiki/Configuration)
 * [Application Development](https://github.com/anupamgogoi0907/porua-docs/wiki/Application-Development)
+### Porua Application Manager (PAM)
+* [PAM](https://github.com/anupamgogoi0907/porua-docs/wiki/Porua-Application-Manager#introduction)
 ### Connector Development
 * [Quick Start](https://github.com/anupamgogoi0907/porua-docs/wiki/Connector-Development-Guide)
 * [Generate Connector Assets](https://github.com/anupamgogoi0907/porua-docs/wiki/Generate-Connector-Assets)
