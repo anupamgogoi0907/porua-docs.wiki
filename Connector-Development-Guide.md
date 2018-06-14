@@ -40,29 +40,28 @@ Here is a simple example,
 package com.custom.connector;
 
 import com.porua.core.processor.MessageProcessor;
+import com.porua.core.tag.ConfigProperty;
 import com.porua.core.tag.Connector;
 import com.porua.core.tag.ConnectorConfig;
 
-@Connector(tagName = "con-one", tagNamespace = "http://www.connector.com/custom", tagSchemaLocation = "http://www.connector.com/custom/custom.xsd", imageName = "hello.png")
+@Connector(tagName = "con-one", 
+	       tagNamespace = "http://www.connector.com/custom", 
+	       tagSchemaLocation = "http://www.connector.com/custom/custom.xsd", 
+	       imageName = "cow.png")
 public class ConnectorOne extends MessageProcessor {
-	private String name;
+
+	@ConfigProperty
+	private String msg;
 
 	@ConnectorConfig(configName = "config-ref", tagName = "con-one-fonfig")
 	private ConnectorOneConfig config;
 
-	
-	@Override
-	public void process() {
-		poruaContext.setPayload("Hello");
-		super.process();
-	}
-	
-	public String getName() {
-		return name;
+	public String getMsg() {
+		return msg;
 	}
 
-	public void setName(String name) {
-		this.name = name;
+	public void setMsg(String msg) {
+		this.msg = msg;
 	}
 
 	public ConnectorOneConfig getConfig() {
@@ -76,6 +75,13 @@ public class ConnectorOne extends MessageProcessor {
 }
 
 ```
+## Annotations
+
+| Annotation  | Arguments | Description
+| ------------- | ------------- |------------- |
+| ConfigProperty  | enumClass  |    If property is a list. (see below for more) |
+| ConnectorConfig  | configName,tagName  | **configName** argument contains the name of the configuration and **tagName** argument is the tag of the configuration       |
+
 Note: **Getter/Setter of all declared properties are mandatory.**
 
 # Connector Configuration
@@ -118,6 +124,7 @@ public class ConnectorOneConfig {
 
 }
 ```
+
 Note: **Getter/Setter of all declared properties are mandatory.**
 
 The **@ConnectorConfig** annotation has the following required parameters,
