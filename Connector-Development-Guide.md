@@ -77,26 +77,51 @@ public class ConnectorOne extends MessageProcessor {
 ```
 ## Annotations
 
-| Annotation  | Arguments | Description
-| ------------- | ------------- |------------- |
-| ConfigProperty  | enumClass  |    If property is a list. (see below for more) |
-| ConnectorConfig  | configName,tagName  | **configName** argument contains the name of the configuration and **tagName** argument is the tag of the configuration       |
+The **@ConfigProperty** annotation has the following required parameters,
+
+| Parameter  | Description |
+| ------------- | ------------- |
+| enumClass  | If property is of list type  |
+
+The **@ConnectorConfig** annotation has the following required parameters,
+
+| Parameter  | Description |
+| ------------- | ------------- |
+| configName  | Name of the configuration.  |
+| tagName  | Name of the xml tag.  |
+
+
+
 
 Note: **Getter/Setter of all declared properties are mandatory.**
 
 # Connector Configuration
 The configuration parameters of the connector can be put in a separate class (although it can be put inside the connector class). Once the configuration is declared in a separate class, it must be linked to the connector. It can be done via **@ConnectorConfig** annotation.
 
-_Note: When a connector configuration is declared in a separate class the **name** property is required._ 
+Note: When a connector configuration is declared in a separate class the **name** property is required._ 
 Here is a simple example,
 ```
 package com.custom.connector;
 
+import com.porua.core.tag.ConfigProperty;
+
 public class ConnectorOneConfig {
 
+	@ConfigProperty
 	private String name;
+
+	@ConfigProperty
 	private String host;
+
+	@ConfigProperty
 	private int port;
+
+	@ConfigProperty(enumClass = METHODS.class)
+	private String method;
+
+	enum METHODS {
+		GET, POST, DELETE, PUT
+	}
 
 	public String getHost() {
 		return host;
@@ -122,17 +147,21 @@ public class ConnectorOneConfig {
 		this.name = name;
 	}
 
+	public String getMethod() {
+		return method;
+	}
+
+	public void setMethod(String method) {
+		this.method = method;
+	}
+
 }
+
 ```
 
 Note: **Getter/Setter of all declared properties are mandatory.**
 
-The **@ConnectorConfig** annotation has the following required parameters,
 
-| Parameter  | Description |
-| ------------- | ------------- |
-| configName  | Name of the configuration.  |
-| tagName  | Name of the xml tag.  |
 
 _Note: As the connector configuration belongs to the same namespace as the connector declaring namespace and schema location is not required._
 
