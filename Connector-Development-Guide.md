@@ -77,18 +77,18 @@ public class ConnectorOne extends MessageProcessor {
 ```
 ## Annotations
 
-The **@ConfigProperty** annotation has the following required parameters,
+The **@ConfigProperty** annotation has the following parameters,
 
-| Parameter  | Description |
-| ------------- | ------------- |
-| enumClass  | If property is of list type  |
+| Parameter  | Description | Required |
+| ------------- | ------------- |------------- |
+| enumClass  | If the property is of list type  | false|
 
-The **@ConnectorConfig** annotation has the following required parameters,
+The **@ConnectorConfig** annotation has the following parameters,
 
-| Parameter  | Description |
-| ------------- | ------------- |
-| configName  | Name of the configuration.  |
-| tagName  | Name of the xml tag.  |
+| Parameter  | Description |Required |
+| ------------- | ------------- |------------- |
+| configName  | Name of the configuration.  |true|
+| tagName  | Name of the xml tag.  |true|
 
 
 
