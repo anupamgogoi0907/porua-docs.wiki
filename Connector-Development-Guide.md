@@ -30,10 +30,10 @@ The required arguments for the annotation are,
 
 | Parameter  | Description |
 | ------------- | ------------- |
-| tagName  | The xml tag of the connector that will be reflected in the application configuration file.  |
+| tagName  | The XML tag of the connector that will be reflected in the application configuration file.  |
 | tagNamespace  | The namespace to which the connector belongs.  |
-| tagSchemaLocation | locationtion of the tag. |
-| imageName | The image that for the connector. It will be reflected in the Eclipse plugin palette. The image must be stored in **src/main/resource** directory. Size of image should be 64x64 pixels. |
+| tagSchemaLocation | Schema location of the tag. |
+| imageName | The image for the connector. It will be reflected in the Eclipse plugin palette. The image must be stored in **src/main/resource** directory. Size of image should be 64x64 pixels. |
 
 Here is a simple example,
 ```
