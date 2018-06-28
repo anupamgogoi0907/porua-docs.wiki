@@ -17,8 +17,13 @@ Click the **+** to add configuration detail as shown below.
   <img height="800" width="800" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/http/http-listener-config.png?raw=true"
 </p>
 
-```
-Note: name property is required.
-```
+## Field description
+| Field  | Description | Required |
+| ------------- | ------------- | ------------- |
+| path  | Base path. The default is /  | true
+| port  | Port of the server. |true |
+| name  | Name of the configuration.  | true|
+| host  | Hostname of the remote server  | true|
+
 # Conclusion
 Once all the fields are filled hit **save** button to reflect the changes in the xml configuration.
