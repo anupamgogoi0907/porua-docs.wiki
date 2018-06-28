@@ -4,8 +4,15 @@ Http Listener is a simple implementation of [Grizzly](https://javaee.github.io/g
 
 _TODO: HTTPS protocol features will be added soonn_
 
-# Configuration
+# Http Listener
 Easy steps to configure the HTTP Listener,
 <p align="left">
-  <img height="600" width="800" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/http/http-listener.png?raw=true"/>
+  <img height="800" width="800" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/http/http-listener.png?raw=true"/>
+</p>
+
+Click the **+** to add configuration detail as shown below.
+
+# Http Configuration
+<p align="left">
+  <img height="800" width="800" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/http/http-listener-config.png?raw=true"
 </p>
