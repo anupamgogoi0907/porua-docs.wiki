@@ -15,13 +15,13 @@ Note that the ESB is not providing any connector/component itself. So, you need 
 # Http Requester Component
 
 <p align="left">
-<img height="800" width="700" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/http/http-requester.png?raw=true" />
+<img height="500" width="400" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/http/http-requester.png?raw=true" />
 </p>
 
 # Configuration
 
 <p align="left">
-<img height="800" width="700" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/http/http-requester-config.png?raw=true" />
+<img height="500" width="500" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/http/http-requester-config.png?raw=true" />
 </p>
 
 ## Field description
