@@ -1,8 +1,18 @@
 # Introduction
 
-Http Listener is a simple implementation of [Grizzly](https://javaee.github.io/grizzly/) server. Currently it supports only HTTP protocol.
+Http Listener is a simple implementation of [Grizzly](https://javaee.github.io/grizzly/) server. Currently, it supports only HTTP protocol. The implementation source code can be found [here](https://github.com/anupamgogoi0907/porua-connectors/tree/master/porua-http).
 
 _TODO: HTTPS protocol features will be added soonn_
+
+# Usage
+To use this module the following depedency must be provided to the application project.
+```
+<dependecy>
+   <groupId>com.porua</groupId>
+   <artifactId>porua-container</artifactId>
+   <version>1.0.0</version>
+</dependency>
+```
 
 # Http Listener
 Easy steps to configure the HTTP Listener,
