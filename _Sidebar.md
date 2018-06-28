@@ -12,6 +12,7 @@
 ### Porua Application
 * [Configuration](https://github.com/anupamgogoi0907/porua-docs/wiki/Configuration)
 * [Application Development](https://github.com/anupamgogoi0907/porua-docs/wiki/Application-Development)
+* [Porua Expression Language](https://github.com/anupamgogoi0907/porua-docs/wiki/Porua-Expression-Language)
 ### Porua Application Manager
 * [PAM](https://github.com/anupamgogoi0907/porua-docs/wiki/Porua-Application-Manager#introduction)
 ### Connector Development
