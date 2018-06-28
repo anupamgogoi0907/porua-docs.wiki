@@ -7,7 +7,7 @@ _TODO: HTTPS protocol features will be added soonn_
 # Usage
 To use this module the following dependency must be provided to the [project](https://github.com/anupamgogoi0907/porua-docs/wiki/Configuration).
 ```
-<dependecy>
+<dependency>
    <groupId>com.porua</groupId>
    <artifactId>porua-http</artifactId>
    <version>1.0.0</version>
