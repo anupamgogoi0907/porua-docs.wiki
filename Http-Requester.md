@@ -6,7 +6,7 @@ To use this module the following dependency must be provided to the [project](ht
 ```
 <dependecy>
    <groupId>com.porua</groupId>
-   <artifactId>porua-container</artifactId>
+   <artifactId>porua-http</artifactId>
    <version>1.0.0</version>
 </dependency>
 ```
@@ -30,6 +30,6 @@ Note that the ESB is not providing any connector/component itself. So, you need 
 | path  | Base path. The default is /  | true
 | port  | Port of the remote server. Provide 0 to skip it  |true |
 | name  | Name of the configuration.  | true|
-| host  | Host name of the remote server  | true|
+| host  | Hostname of the remote server  | true|
 | headersfile  | The path to the header properties file under **resource** directory    | false|
 | paramsfile  | The path to the parameter properties file under **resource** directory    | false|
