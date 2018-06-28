@@ -14,7 +14,11 @@ Http requester connector is based on [Grizzly](https://javaee.github.io/grizzly/
 </p>
 
 ## Field description
-| Field  | Description |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Field  | Description | Required |
+| ------------- | ------------- | ------------- |
+| path  | Base path. The default is /  | true
+| port  | Port of the remote server. Provide 0 to skip it  |true |
+| name  | Name of the configuration.  | true|
+| host  | Host name of the remote server  | true|
+| headersfile  | The path to the header properties file under **resource** directory    | false|
+| paramsfile  | The path to the parameter properties file under **resource** directory    | false|
