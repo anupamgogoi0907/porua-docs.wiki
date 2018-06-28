@@ -5,7 +5,7 @@ Http Listener is a simple implementation of [Grizzly](https://javaee.github.io/g
 _TODO: HTTPS protocol features will be added soonn_
 
 # Usage
-To use this module the following depedency must be provided to the application project.
+To use this module the following dependency must be provided to the [project](https://github.com/anupamgogoi0907/porua-docs/wiki/Configuration).
 ```
 <dependecy>
    <groupId>com.porua</groupId>
