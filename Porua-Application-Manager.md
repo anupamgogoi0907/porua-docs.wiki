@@ -15,7 +15,9 @@ Once the ESB is up and running start the PAM module,
 sh run-pam.sh
 ```
 # Using PAM
-Navigate to http://localhost:8080/ and you will be presented with a very simple gui.
+Navigate to http://localhost:8080/ and you will be presented with a very simple interface,
+
+![UI](https://github.com/anupamgogoi0907/porua-docs/blob/master/images/pam/login.png?raw=true)
 Use the following credentials,
 ```
 login: admin
