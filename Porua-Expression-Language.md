@@ -28,6 +28,8 @@ mapVariable['access_token']
 ```
 json:($.access_token,payload)
 ```
+In the expression json:(arg1,arg2), the first argument is the JSON path and the second argument is the JSON data. In our example, our JSON data is in the payload. It can be anything e.g  json:($.access_token,mapVariable['jsondata']) is valid if we have assign some valid JSON string to the jsondata variable.
+
 This expression will extract the field  **access_token** from the JSON payload from its root. To learn more JSON path please read [this.](https://github.com/json-path/JsonPath) 
 
 * String literals must be single quoted.
