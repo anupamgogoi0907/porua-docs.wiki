@@ -9,7 +9,7 @@ To use this module the following dependency must be provided to the [project](ht
 ```
 <dependecy>
    <groupId>com.porua</groupId>
-   <artifactId>porua-container</artifactId>
+   <artifactId>porua-http</artifactId>
    <version>1.0.0</version>
 </dependency>
 ```
