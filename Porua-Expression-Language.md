@@ -13,11 +13,15 @@ Basic support for an expression language has been added to the initial version. 
 
 # Expression
 
-The runtime supports Porua Expression as well as [JSON expression.](https://github.com/json-path/JsonPath) 
+The runtime supports Porua Expression as well as [JSON expression.](https://github.com/json-path/JsonPath)
+An expression must not be enclosed with **"**. The following is a wrong expression,
+**"**mapVariable['access_token']**"** or **'**mapVariable['access_token']**'**
 
-* Setting a value to a variable in the Variable Setter component.
-```
-mapVariable['Id']
-```
-This 
+
+# Examples
+
+* Extract the value of a variable calles **access_token**
+mapVariable['access_token']
+
+
 
