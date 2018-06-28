@@ -6,6 +6,7 @@
 * [About](https://github.com/anupamgogoi0907/porua-docs/wiki/Connectors)
 * [Http Listener](https://github.com/anupamgogoi0907/porua-docs/wiki/Http-Listener#introduction)
 * [Http Requester](https://github.com/anupamgogoi0907/porua-docs/wiki/Http-Requester#introduction)
+* [Basic Components](https://github.com/anupamgogoi0907/porua-docs/wiki/Basic-Components)
 ### Eclipse Plugin
 * [About](https://github.com/anupamgogoi0907/porua-docs/wiki/Eclipse-Plugin)
 ### Porua Application
