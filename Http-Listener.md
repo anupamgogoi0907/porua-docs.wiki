@@ -13,6 +13,7 @@ To use this module the following dependency must be provided to the [project](ht
    <version>1.0.0</version>
 </dependency>
 ```
+Note that the ESB is not providing any connector/component itself. So, you need to inject the dependencies manually to the application project.
 
 # Http Listener
 Easy steps to configure the HTTP Listener,
