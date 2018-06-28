@@ -64,7 +64,7 @@ It simply logs the payload of the application. The log level is info.
 </p
 
 
-# JSON To Java
+# Json To Java
 
 It simply converts JSON payload to java objects (map).
 
@@ -73,7 +73,7 @@ It simply converts JSON payload to java objects (map).
 </p
 
 
-# JSON To XML
+# Json To XML
 
 It simply converts JSON payload to XML.
 
