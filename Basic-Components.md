@@ -54,3 +54,10 @@ For example,
 mapVariable['access_token']
 ```
 To know more about it, please read [Porua Expression Language](https://github.com/anupamgogoi0907/porua-docs/wiki/Porua-Expression-Language).
+
+# Logger
+
+It simply logs the payload of the application. The log level is info.
+<p align="left">
+<img height="400" width="500" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/basic/logger.png?raw=true" />
+</p
