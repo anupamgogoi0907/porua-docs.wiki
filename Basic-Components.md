@@ -1,6 +1,6 @@
 # Introduction
 
-Some basic components are provided in the module.
+Some basic components are provided in the module. The source code can be found [here.](https://github.com/anupamgogoi0907/porua-connectors/tree/master/porua-components)
 
 # Usage
 To use this module the following dependency must be provided to the [project](https://github.com/anupamgogoi0907/porua-docs/wiki/Configuration).
@@ -12,3 +12,25 @@ To use this module the following dependency must be provided to the [project](ht
 </dependency>
 ```
 Note that the ESB is not providing any connector/component itself. So, you need to inject the dependencies manually to the application project.
+
+# Payload Setter
+
+The payload can be set manually using this component.
+<p align="left">
+<img height="600" width="500" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/basic/set-payload.png?raw=true" />
+</p>
+
+| Field        | Description|
+| ------------- |:-------------:| 
+| file      | File path to load payload | 
+| payload      | The payload string      |
+
+Note: **file**  input gets priority if both are present.
+
+## Porua Expression 
+**payload** field accepts Porua Expression Language (PEL).
+For example, 
+```
+mapVariable['access_token']
+```
+To know more about it ,please read this.
