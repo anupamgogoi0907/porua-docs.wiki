@@ -15,7 +15,7 @@ Basic support for an expression language has been added to the initial version. 
 
 The runtime supports Porua Expression as well as [JSON expression.](https://github.com/json-path/JsonPath)
 An expression must not be enclosed with **"**. The following is a wrong expression,
-**"**mapVariable['access_token']**"** or **'**mapVariable['access_token']**'**
+**"mapVariable['access_token']"** or **'mapVariable['access_token']'**
 
 
 # Examples
