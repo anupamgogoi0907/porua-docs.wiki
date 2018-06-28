@@ -33,4 +33,4 @@ For example,
 ```
 mapVariable['access_token']
 ```
-To know more about it ,please read this.
+To know more about it, please read Porua Expression Language](https://github.com/anupamgogoi0907/porua-docs/wiki/Porua-Expression-Language).
