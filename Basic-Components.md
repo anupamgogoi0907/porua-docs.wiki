@@ -57,14 +57,16 @@ To know more about it, please read [Porua Expression Language](https://github.co
 
 # Logger
 
-It simply logs the payload of the application. The log level is info.
+It simply logs the payload of the application.The log level is **info**.
 
 <p align="left">
 <img height="400" width="500" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/basic/logger.png?raw=true" />
 </p
 
+_Improvement: Instead of the payload it should accept any value to be logged._
 
-# Json To Java
+
+# JSON To Java
 
 It simply converts JSON payload to java objects (map).
 
@@ -72,11 +74,14 @@ It simply converts JSON payload to java objects (map).
 <img height="400" width="500" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/basic/json-to-java.png?raw=true" />
 </p
 
+_Improvement: Instead of the payload it should accept any value to be transformed._
 
-# Json To XML
+# JSON To XML
 
 It simply converts JSON payload to XML.
 
 <p align="left">
 <img height="400" width="500" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/basic/json-to-xml.png?raw=true" />
 </p
+
+_Improvement: Instead of the payload it should accept any value to be transformed._
