@@ -36,7 +36,7 @@ json:($.access_token,mapVariable['jsondata'])
 
 is valid if we have assigned some valid JSON string (or InputStream) to the jsondata variable.
 
-This expression will extract the field  **access_token** from the JSON payload from its root. To learn more JSON path please read [this.](https://github.com/json-path/JsonPath) 
+This expression will extract the field  **access_token** from the JSON payload from its root. To learn more on JSON path please read [this.](https://github.com/json-path/JsonPath) 
 
 * String literals must be single quoted.
 E.g 'Hello World' valid while "Hello World" is invalid.
