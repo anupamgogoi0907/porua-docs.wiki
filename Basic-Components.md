@@ -63,7 +63,7 @@ It simply logs the payload of the application.The log level is **info**.
 <img height="400" width="500" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/basic/logger.png?raw=true" />
 </p
 
-_Improvement: Instead of the payload it should accept any value to be logged._
+_Improvement: Instead of the payload it should accept any value to be logged and also the log level should be user choosable._
 
 
 # JSON To Java
