@@ -20,3 +20,4 @@ Please check the Youtube videos:
 * [Porua Application Develppment](https://www.youtube.com/watch?v=nvXB7bsQdEI)
 * [Custom Connector Development](https://youtu.be/TlEfpm4ptzE)
 * [Porua Application Manager](https://youtu.be/Z5kKuAu0f2Y)
+* [Porua Expression Language](https://youtu.be/JGDEwBGfCks)
