@@ -30,6 +30,7 @@ json:($.access_token,payload)
 ```
 This expression will extract the field  **access_token** from the JSON payload from its root. To learn more JSON path please read [this.](https://github.com/json-path/JsonPath) 
 
-
+* String literals must be single quoted.
+E.g 'Hello World' valid while "Hello World" is invalid.
 
 
