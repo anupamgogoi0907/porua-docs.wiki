@@ -1,6 +1,17 @@
 # Introduction 
 Http requester connector is based on [Grizzly](https://javaee.github.io/grizzly/)
 
+# Usage
+To use this module the following dependency must be provided to the [project](https://github.com/anupamgogoi0907/porua-docs/wiki/Configuration).
+```
+<dependecy>
+   <groupId>com.porua</groupId>
+   <artifactId>porua-container</artifactId>
+   <version>1.0.0</version>
+</dependency>
+```
+Note that the ESB is not providing any connector/component itself. So, you need to inject the dependencies manually to the application project.
+
 # Http Requester Component
 
 <p align="left">
