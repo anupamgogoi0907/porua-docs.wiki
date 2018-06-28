@@ -33,4 +33,24 @@ For example,
 ```
 mapVariable['access_token']
 ```
-To know more about it, please read Porua Expression Language](https://github.com/anupamgogoi0907/porua-docs/wiki/Porua-Expression-Language).
+To know more about it, please read [Porua Expression Language](https://github.com/anupamgogoi0907/porua-docs/wiki/Porua-Expression-Language).
+
+# Variable Setter
+
+It can be used to set variable.
+<p align="left">
+<img height="600" width="500" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/basic/set-variable.png?raw=true" />
+</p
+
+| Field        | Description|
+| ------------- |:-------------:| 
+| name      | Name of the variable | 
+| value      | value of the variable     |
+
+## Porua Expression 
+**value** field accepts Porua Expression Language (PEL).
+For example, 
+```
+mapVariable['access_token']
+```
+To know more about it, please read [Porua Expression Language](https://github.com/anupamgogoi0907/porua-docs/wiki/Porua-Expression-Language).
