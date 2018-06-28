@@ -16,3 +16,9 @@ Click the **+** to add configuration detail as shown below.
 <p align="left">
   <img height="800" width="800" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/http/http-listener-config.png?raw=true"
 </p>
+
+```
+Note: name property is required.
+```
+# Conclusion
+Once all the fields are filled hit **save** button to reflect the changes in the xml configuration.
