@@ -6,5 +6,6 @@ _TODO: HTTPS protocol features will be added soonn_
 
 # Configuration
 Easy steps to configure the HTTP Listener,
-
-![](https://github.com/anupamgogoi0907/porua-docs/blob/master/images/http/http-listener.png?raw=true)
+<p align="left">
+  <img height="600" width="800" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/http/http-listener.png?raw=true"/>
+</p>
