@@ -87,4 +87,23 @@ It simply converts JSON payload to XML.
 _Improvement: Instead of the payload it should accept any value to be transformed._
 
 # Java Component
-You can extend the logic using the Java Component.
+
+You can extend the logic using the Java Component. Here is a simple screenshot,
+<p align="left">
+<img height="400" width="500" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/basic/java-comp.png?raw=true" />
+</p
+
+To write your own logic, create a class that extends the Pluggable interface. Here is a demo snippet.
+```
+@Override
+	public void onCall(ApplicationContext springCtx, PoruaContext poruaCtx, Object payload) {
+		InputStream is = (InputStream) payload;
+		DocumentContext ctx = JsonPath.parse(is);
+		Object res = ctx.read("$.data[0]");
+
+		// Set the payload to the extracted data.
+		poruaCtx.setPayload(res);
+		
+	}
+
+```
