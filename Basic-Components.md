@@ -93,17 +93,27 @@ You can extend the logic using the Java Component. Here is a simple screenshot,
 <img height="400" width="500" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/basic/java-comp.png?raw=true" />
 </p
 
+| Field        | Description|
+| ------------- |:-------------:| 
+| className      | The class implementing the Pluggable interface. | 
+
 To write your own logic, create a class that extends the Pluggable interface. Here is a demo snippet.
 ```
 @Override
-	public void onCall(ApplicationContext springCtx, PoruaContext poruaCtx, Object payload) {
+public void onCall(ApplicationContext springCtx, PoruaContext poruaCtx, Object payload) {
 		InputStream is = (InputStream) payload;
 		DocumentContext ctx = JsonPath.parse(is);
 		Object res = ctx.read("$.data[0]");
 
 		// Set the payload to the extracted data.
 		poruaCtx.setPayload(res);
-		
 	}
 
 ```
+Description of the method parameters,
+
+| Parameter        | Description|
+| ------------- |:-------------:| 
+| ApplicationContext      | The Spring context of the application | 
+| PoruaContext      | It contains the declared variables, Http headers, parameters etc |
+| Object      | This is a copy of the actual payload. If you need to modify the payload make changes on it and then set the payload of the application in the PoruaContext.setPayload(value) |
