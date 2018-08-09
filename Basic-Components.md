@@ -85,3 +85,6 @@ It simply converts JSON payload to XML.
 </p
 
 _Improvement: Instead of the payload it should accept any value to be transformed._
+
+# Java Component
+You can extend the logic using the Java Component.
