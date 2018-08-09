@@ -93,6 +93,8 @@ You can extend the logic using the Java Component. Here is a simple screenshot,
 <img height="400" width="500" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/basic/java-comp.png?raw=true" />
 </p
 
+Field description,
+
 | Field        | Description|
 | ------------- |:-------------:| 
 | className      | The class implementing the Pluggable interface. | 
