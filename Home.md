@@ -22,4 +22,4 @@ Please check the Youtube videos:
 * [Porua Application Manager](https://youtu.be/Z5kKuAu0f2Y)
 * [Porua Expression Language](https://youtu.be/JGDEwBGfCks)
 * [Porua Switch and Sub-Flow](https://youtu.be/IEoY5FT9U-k)
-* [Porua Java Component][https://youtu.be/Jsahhfg7sLg]
+* [Porua Java Component](https://youtu.be/Jsahhfg7sLg)
