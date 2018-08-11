@@ -9,7 +9,7 @@ Currently, there are two phases in Connector development.
 
 And the most exciting thing is that all the above things happen in the same piece of code. Only needs to execute different Maven goals.
 
-_Note: In future releases this functionality will be improved. With only one goal execution of Maven all the steps will be performed._
+_Note: In future releases, this functionality will be improved. With only one goal execution of Maven, all the steps will be performed._
 
 # Connector Archetype
 The connector project starts with a Maven archetype. Here is the example,
@@ -17,6 +17,7 @@ The connector project starts with a Maven archetype. Here is the example,
 mvn -B archetype:generate \
   -DarchetypeGroupId=com.porua \
   -DarchetypeArtifactId=archetype-connector-archetype \
+  -DarchetypeVersion=1.0.0 \
   -DgroupId=com.demo \
   -DartifactId=my-connector
 ```
@@ -33,7 +34,7 @@ The required arguments for the annotation are,
 | tagName  | The XML tag of the connector that will be reflected in the application configuration file.  |
 | tagNamespace  | The namespace to which the connector belongs.  |
 | tagSchemaLocation | Schema location of the tag. |
-| imageName | The image for the connector. It will be reflected in the Eclipse plugin palette. The image must be stored in **src/main/resource** directory. Size of image should be 64x64 pixels. |
+| imageName | The image for the connector. It will be reflected in the Eclipse plugin palette. The image must be stored in **src/main/resource** directory. Size of the image should be 64x64 pixels. |
 
 Here is a simple example,
 ```
