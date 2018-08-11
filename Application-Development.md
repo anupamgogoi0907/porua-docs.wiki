@@ -10,7 +10,12 @@ Before starting application development please install Maven and [configure](htt
 ## Create Porua Application
 Use the following archetype to create a Porua Application,
 ```
-mvn -B archetype:generate -DarchetypeGroupId=com.porua -DarchetypeArtifactId=archetype-porua-archetype -DarchetypeVersion=1.0.0  -DgroupId=com.dev.app -DartifactId=my-app
+mvn -B archetype:generate \
+    -DarchetypeGroupId=com.porua \
+    -DarchetypeArtifactId=archetype-porua-archetype \
+    -DarchetypeVersion=1.0.0  \
+    -DgroupId=com.dev.app \
+    -DartifactId=my-app
 ```
 Once the project is created browse to the root folder of the project and execute the following Maven commands,
 
