@@ -34,5 +34,10 @@ To execute the API Router it must be provided with a server configuration.
 | ------------- | ------------- |-------------  |
 |serverPath  | The path at which the Swager server will be located at. E.g. /app  |true|
 | port  | Http/s port of the server  |true|
-| name | Identity of the server configuration.It is referenced in the API Router's **config-ref **element.  |true|
+| name | Identity of the server configuration. It is referenced in the API Router's **config-ref **element.  |true|
 | protocol  | HTTP & HTTPS. For the time being the platform supports only HTTP protocol  |true|
+
+# How to use the paths
+Every time a request is made to a particular resource, the URL of the resource is stored in a Porua Context variable called **path**. To access this variable anywhere across the flow, you can use the expression **mapVariable['path']**. For details of the PEL please read [this.](https://github.com/anupamgogoi0907/porua-docs/wiki/Porua-Expression-Language)
+
+To make use of the API Router, you need to drop & drop a Switch component just after the API Router component.
