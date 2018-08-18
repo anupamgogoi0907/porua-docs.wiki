@@ -8,9 +8,10 @@ To use this module the following dependency must be provided to the [project](ht
    <groupId>com.porua</groupId>
    <artifactId>porua-http</artifactId>
    <version>1.0.0</version>
+   <scope>provided</scope>
 </dependency>
 ```
-Note that the ESB is not providing any connector/component itself. So, you need to inject the dependencies manually to the application project.
+Note that the ESB is providing the connector itself.So,you can use the _provided_ scope in Maven dependency.
 
 # Http Requester Component
 
