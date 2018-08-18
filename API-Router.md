@@ -40,4 +40,9 @@ To execute the API Router it must be provided with a server configuration.
 # How to use the paths
 Every time a request is made to a particular resource, the URL of the resource is stored in a Porua Context variable called **path**. To access this variable anywhere across the flow, you can use the expression **mapVariable['path']**. For details of the PEL please read [this.](https://github.com/anupamgogoi0907/porua-docs/wiki/Porua-Expression-Language)
 
-To make use of the API Router, you need to drop & drop a Switch component just after the API Router component.
+To make use of the API Router, you need to drop & drop a Switch component just after the API Router component. Check the figure below,
+<p align="left">
+  <img height="600" width="600" src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/router/api-resource-switch.png?raw=true"/>
+</p>
+
+In each switch case condition of the switch block you can provide the path obtained via context variable as shown in the figure above. E.g **mapVariable['path']=='GET:/users' **
