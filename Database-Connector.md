@@ -1,6 +1,10 @@
 # Introduction
 The DB connector can connect to SQL,MySQL,Oracle,H2 database etc using JDBC driver.
 
+<p align="center">
+  <img src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/app.gif?raw=true"/>
+</p>
+
 # Usage
 To use the DB Connector use the following maven dependency in your project.
 
