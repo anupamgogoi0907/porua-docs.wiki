@@ -2,7 +2,7 @@
 The DB connector can connect to SQL,MySQL,Oracle,H2 database etc using JDBC driver.
 
 <p align="center">
-  <img src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/app.gif?raw=true"/>
+  <img src="https://github.com/anupamgogoi0907/porua-docs/blob/master/images/db/porua-api-router.gif?raw=true"/>
 </p>
 
 # Usage
