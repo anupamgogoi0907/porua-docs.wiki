@@ -8,6 +8,7 @@
 * [Http Requester](https://github.com/anupamgogoi0907/porua-docs/wiki/Http-Requester#introduction)
 * [Basic Components](https://github.com/anupamgogoi0907/porua-docs/wiki/Basic-Components)
 * [API Router](https://github.com/anupamgogoi0907/porua-docs/wiki/API-Router)
+* [DB Connector](https://github.com/anupamgogoi0907/porua-docs/wiki/Database-Connector)
 ### Eclipse Plugin
 * [About](https://github.com/anupamgogoi0907/porua-docs/wiki/Eclipse-Plugin)
 ### Porua Application
