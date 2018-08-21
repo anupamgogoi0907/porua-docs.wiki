@@ -1,6 +1,19 @@
 # Introduction
 It simplifies the implementation of RESTful services. The router takes a Swagger (2.0.0) definition as the primary input.
 
+# Usage
+To use this module the following dependency must be provided to the project.
+```
+<dependency>
+   <groupId>com.porua</groupId>
+   <artifactId>porua-api-router</artifactId>
+   <version>1.0.0</version>
+   <scope>provided</scope>
+</dependency>
+```
+
+Note that the ESB is providing the connector itself.So,you can use the provided scope in Maven dependency.
+
 # Configuration
 
 <p align="left">
