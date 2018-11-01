@@ -2,29 +2,30 @@
 Please add the following repository to your Maven settings.xml
 ```
 <?xml version="1.0" encoding="UTF-8"?>
-<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
-	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-	xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd">
-	<activeProfiles>
-		<activeProfile>porua</activeProfile>
-	</activeProfiles>
-	<profiles>
-		<profile>
-			<id>porua</id>
-			<repositories>
-				<repository>
-					<id>porua-repo</id>
-					<url>https://rawgit.com/anupamgogoi0907/porua-docs/porua-artifacts/</url>
-				</repository>
-			</repositories>
-                        <pluginRepositories>
-				<pluginRepository>
-					<id>porua-plugin</id>
-					<url>https://rawgit.com/anupamgogoi0907/porua-docs/porua-artifacts/</url>
-				</pluginRepository>
-			</pluginRepositories>
-		</profile>
-	</profiles>
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0" 
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+  xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 
+  http://maven.apache.org/xsd/settings-1.0.0.xsd">
+  <activeProfiles>
+    <activeProfile>porua</activeProfile>
+  </activeProfiles>
+  <profiles>
+    <profile>
+      <id>porua</id>
+      <repositories>
+        <repository>
+          <id>porua-repo</id>
+          <url>https://bitbucket.org/anupamgogoi/porua-artifacts/raw/master/</url>
+        </repository>
+      </repositories>
+      <pluginRepositories>
+        <pluginRepository>
+          <id>porua-plugin</id>
+          <url>https://bitbucket.org/anupamgogoi/porua-artifacts/raw/master/</url>
+        </pluginRepository>
+      </pluginRepositories>
+    </profile>
+  </profiles>
 </settings>
 ```
 ## Create Porua Application
