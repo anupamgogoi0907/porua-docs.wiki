@@ -2,7 +2,7 @@
 The Eclipse plugin is very simple. It is developed and tested on Eclipse Oxygen.
 
 # Download
-Please download the Eclipse plugin from this [link](https://rawgit.com/anupamgogoi0907/porua-docs/porua-artifacts/eclipse-pluign/porua.plugin.PoruaEclipsePlugin_1.0.0.jar)
+Please download the Eclipse plugin from this [link](https://bitbucket.org/anupamgogoi/porua-artifacts/raw/master/eclipse-pluign/porua.plugin.PoruaEclipsePlugin_1.0.0.jar)
 
 # Installation 
 With the initial release, the plugin installation is manual. Please paste the downloaded plugin jar inside the **dropins** directory of your eclipse installation. Please check this screenshot,
